@@ -1,0 +1,26 @@
+---
+title: "陈霜"
+image: touxiang.jpg
+about:
+  template: jolla
+  links:
+    - icon: envelope
+      text: 邮箱
+      href: "mailto:905215327@qq.com"
+    - icon: github
+      text: Github
+      href: https://github.com
+---
+
+欢迎来到我的主页！我正在学习数据驱动的可重复性研究。
+
+## 🎓 关于我
+- 学号：202503120181
+- 专业：农业工程与信息技术
+- 兴趣：数据分析、机器学习、侵蚀沟预测
+
+## 💻 技能
+- 📊 R语言
+- 🐍 Python
+- 📝 Quarto
+
