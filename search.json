@@ -1,0 +1,30 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "陈霜",
+    "section": "",
+    "text": "欢迎来到我的主页！我正在学习数据驱动的可重复性研究。"
+  },
+  {
+    "objectID": "index.html#关于我",
+    "href": "index.html#关于我",
+    "title": "陈霜",
+    "section": "🎓 关于我",
+    "text": "🎓 关于我\n\n学号：202503120181\n专业：农业工程与信息技术\n兴趣：数据分析、机器学习、侵蚀沟预测"
+  },
+  {
+    "objectID": "index.html#技能",
+    "href": "index.html#技能",
+    "title": "陈霜",
+    "section": "💻 技能",
+    "text": "💻 技能\n\n📊 R语言\n🐍 Python\n📝 Quarto"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About Me",
+    "section": "",
+    "text": "详细介绍\n这是我的第一个 Quarto 个人网站！我正在学习数据驱动的可重复性研究。"
+  }
+]
